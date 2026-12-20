@@ -1,0 +1,25 @@
+const books = [
+  { id: 1, title: '가호', author: '무라카미 하루키', genre: 'novel',
+    rating: 5, isRead: true, isBest: true,
+    desc: '하루키 특유의 몽환적인 문체로 상실과 치유를 그려낸 장편 소설입니다.' },
+  { id: 2, title: '태풍의 이름을 잊는 것 처럼', author: '정세랑', genre: 'novel',
+    rating: 4, isRead: true, isBest: false,
+    desc: '기억의 파편 속에서 서로를 지켜내는 인물들의 따뜻한 연대를 담은 작품입니다.' },
+  { id: 3, title: '폴터가이스트의 죄수', author: '가미조 가즈키', genre: 'novel',
+    rating: 3, isRead: false, isBest: false,
+    desc: '초자연적 현상이 일어나는 저택에 갇힌 인물들의 미스터리 추리 소설입니다.' },
+  { id: 4, title: '자연의 것들은 그저 자란다', author: '이윤 리', genre: 'essay',
+    rating: 5, isRead: true, isBest: true,
+    desc: '정원을 가꾸며 삶과 시간의 본질을 사유한 깊이 있는 에세이입니다.' },
+  { id: 5, title: '바이브 코딩 도전기: 내가 쓰려고 만든 앱이 앱 스토어 1위까지', author: '김솔', genre: 'it',
+    rating: 4, isRead: false, isBest: true,
+    desc: 'AI와 함께 아이디어를 실제 서비스로 구현해 1위를 달성한 실전 개발기입니다.' },
+  { id: 6, title: 'AI 시대 수학 펀더멘털', author: '민재식', genre: 'it',
+    rating: 5, isRead: false, isBest: false,
+    desc: '인공지능의 핵심 원리를 이해하기 위해 꼭 필요한 선형대수와 확률 기초를 다룹니다.' },
+  { id: 7, title: '하네스 엔지니어링으로 완성하는 에이전틱 AI', author: '고돈호', genre: 'it',
+    rating: 3, isRead: true, isBest: false,
+    desc: '자율적으로 동작하는 AI 에이전트를 안정적으로 설계하고 검증하는 엔지니어링 안내서입니다.' },
+];
+
+export default books;
